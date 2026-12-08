@@ -21,6 +21,29 @@ def check_mean(seq, key, expected):
            f"Unexpected {key} mean")
 
 
+def check_case3():
+    pairs = rows("results/candidates/case3_condition_a_masking.csv")
+    expected = {(10, 18): "smoothie", (15, 18): "beer"}
+    verify(len(pairs) == 2, "Unexpected Case 3 record count")
+    for row in pairs:
+        indices = int(row["unit_i_index"]), int(row["unit_j_index"])
+        verify(row["tweet_index"] == "172" and row["lig_steps"] == "800"
+               and row["unit_i_text"] == expected.pop(indices) and row["unit_j_text"] == "#irony",
+               "Unexpected Case 3 pair")
+        original = float(row["original_logit"])
+        masked_i = float(row["single_masked_logit_i"])
+        masked_j = float(row["single_masked_logit_j"])
+        masked_both = float(row["joint_masked_logit"])
+        for key, value in (("delta_i", original - masked_i),
+                           ("delta_j", original - masked_j),
+                           ("delta_ij", original - masked_both),
+                           ("delta_j_given_i_masked", masked_i - masked_both),
+                           ("interaction_signed", (original - masked_both) -
+                            ((original - masked_i) + (original - masked_j)))):
+            verify(math.isclose(float(row[key]), value, rel_tol=0, abs_tol=1e-15),
+                   f"Case 3 pair {indices}: inconsistent {key}")
+
+
 def main():
     labels = rows("annotations/frozen_labels.csv")
     one = [r for r in rows("results/level1/per_tweet.csv") if r["mapping_valid"]=="True"]
@@ -41,7 +64,8 @@ def main():
     f2 = [r for r in ab if r["formal"]=="True"]
     verify(len(f2)==245,"Unexpected A/C F2 scope")
     check_mean(f2,"C_D",.0400)
-    print("Released sample counts, strict subsets and headline means verified.")
+    check_case3()
+    print("Released sample counts, strict subsets, headline means and Case 3 logit arithmetic verified.")
 
 
 if __name__=="__main__":

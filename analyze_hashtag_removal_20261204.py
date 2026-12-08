@@ -11,7 +11,6 @@ from scipy import stats
 
 from analyze_full800_statistics import bootstrap_cliff
 from analyze_level2_phase3_formal import biserial, ci, holm, kw_result, rng_for, sign_result, wilcoxon_result
-from run_hashtag_removal_20261204 import L1,L2,O,OUT,ROOT,TAG,URL,dump,load,readcsv,rho,sha
 
 CATS=['polarity_contrast','situational_irony','other_verbal_irony']
 KEYS=['lig_i','lig_j','delta_i','delta_j','additive_joint_attribution','delta_ij','interaction_signed']
@@ -32,6 +31,8 @@ def grouped_pairs(path):
 
 
 def engineering_audit():
+    from run_hashtag_removal_20261204 import L1, OUT, TAG, URL, load, sha
+
     # Exact source preservation and independent deletion checks, without metrics.
     m=load(OUT/'manifest.json')
     for s in m['samples']:
@@ -74,6 +75,8 @@ def semantic_flags(d, original_candidates):
 
 
 def build_b():
+    from run_hashtag_removal_20261204 import L1, L2, O, OUT, dump, load, readcsv, rho
+
     p=OUT/'filtered_original_B.json'
     if p.exists():return load(p)
     old2={int(r['test_index']):r for r in readcsv(L2/'per_tweet_results.csv')}
@@ -165,6 +168,8 @@ def posthoc(groups,metric,prefix,scope,statrows,run=True):
 
 
 def migrate(records):
+    from run_hashtag_removal_20261204 import O, OUT, load, readcsv
+
     old=[r for r in readcsv(O/'level2_linguistic_pair_case_analysis_v03/matched_candidates.csv') if r['status']=='matched']
     assert len(old)==243
     reviews={(int(r['test_index']),int(r['old_i']),int(r['old_j'])):r for r in readcsv(OUT/'candidate_text_review.csv')}
@@ -210,30 +215,8 @@ def migrate(records):
     return out
 
 
-def analyze():
-    b=build_b();rows=[]
-    for i,r in b.items():
-        cp=load(OUT/f'checkpoints/{i}.json')
-        d=load(OUT/f'inputs/{i}.json')
-        j=load(OUT/f'joint_checkpoints/{i}.json') if r['formal'] else {}
-        r.update(C_F1=cp['F1'],C_F2=j.get('F2'),C1_reason=cp['reason'],C2_reason=j.get('reason'),
-                 C_units=len(d['units']),C_pairs=j.get('n_pairs'),C_mapping_valid=not d['mapping']['errors'],
-                 new_strict=cp['strict_pass'],C_absolute_delta=cp['absolute_delta'],C_relative_delta=cp['relative_delta'],
-                 C_denominator_warning=cp['denominator_warning'],C_approximation=bool(d['approximation']),
-                 C_original_irony_logit=cp['raw_logits'][1],C_original_non_irony_logit=cp['raw_logits'][0],
-                 A_original_irony_logit=load(L1/f'checkpoints/{i}.json')['run']['original_logit'])
-        for n,source in [(1,cp),(2,j)]:
-            z=source.get('random') or {}
-            r.update({f'C_random{n}_{k}':z.get(k) for k in ['mean','sd','median','p025','p975','proportion_ge']})
-        for v in 'ABC':
-            f,g=r[f'{v}_F1'],r[f'{v}_F2']
-            r[f'{v}_D']=g-f if f is not None and g is not None else None
-        for v,w in ('AB','BC','AC'):
-            for field in ['F1','F2','D']:
-                x,y=r[f'{v}_{field}'],r[f'{w}_{field}']
-                r[f'{v}{w}_{field}_change']=y-x if x is not None and y is not None else None
-        rows.append(r)
-    by={r['test_index']:r for r in rows}
+def statistical_tables(rows):
+    """Run the recorded statistics on assembled, typed per-tweet metrics."""
     assert len(rows)==310 and sum(r['formal'] for r in rows)==245
     summaries=[];statrows=[]; contrasts=[];base_rows=[];scopes={}
     for level in ['L1','L2']:
@@ -326,17 +309,56 @@ def analyze():
         for field in ['wilcoxon_p','sign_p']:
             for x,v in zip(q,holm([r[field] if r[field] is not None else 1 for r in q])):
                 x[field+'_holm']=v if x[field] is not None else None
+    tables = {
+        'groups.csv': summaries,
+        'tests.csv': statrows,
+        'paired_change.csv': contrasts,
+        'matched_random.csv': base_rows,
+    }
+    return tables, scopes
+
+
+def analyze():
+    from run_hashtag_removal_20261204 import L1, OUT, ROOT, dump, load, sha
+
+    b=build_b();rows=[]
+    for i,r in b.items():
+        cp=load(OUT/f'checkpoints/{i}.json')
+        d=load(OUT/f'inputs/{i}.json')
+        j=load(OUT/f'joint_checkpoints/{i}.json') if r['formal'] else {}
+        r.update(C_F1=cp['F1'],C_F2=j.get('F2'),C1_reason=cp['reason'],C2_reason=j.get('reason'),
+                 C_units=len(d['units']),C_pairs=j.get('n_pairs'),C_mapping_valid=not d['mapping']['errors'],
+                 new_strict=cp['strict_pass'],C_absolute_delta=cp['absolute_delta'],C_relative_delta=cp['relative_delta'],
+                 C_denominator_warning=cp['denominator_warning'],C_approximation=bool(d['approximation']),
+                 C_original_irony_logit=cp['raw_logits'][1],C_original_non_irony_logit=cp['raw_logits'][0],
+                 A_original_irony_logit=load(L1/f'checkpoints/{i}.json')['run']['original_logit'])
+        for n,source in [(1,cp),(2,j)]:
+            z=source.get('random') or {}
+            r.update({f'C_random{n}_{k}':z.get(k) for k in ['mean','sd','median','p025','p975','proportion_ge']})
+        for v in 'ABC':
+            f,g=r[f'{v}_F1'],r[f'{v}_F2']
+            r[f'{v}_D']=g-f if f is not None and g is not None else None
+        for v,w in ('AB','BC','AC'):
+            for field in ['F1','F2','D']:
+                x,y=r[f'{v}_{field}'],r[f'{w}_{field}']
+                r[f'{v}{w}_{field}_change']=y-x if x is not None and y is not None else None
+        rows.append(r)
+    by={r['test_index']:r for r in rows}
+    tables, scopes = statistical_tables(rows)
     migration=migrate(by)
     errors=[{k:r[k] for k in ['test_index','category','formal','B1_reason','B2_reason','C1_reason','C2_reason','strict_alignment',
                              'semantic_status','semantic_flags','new_strict','C_absolute_delta','C_relative_delta','C_denominator_warning','C_approximation']}
             for r in rows if not (r['strict_alignment'] and r['new_strict'])
             or r['C_denominator_warning'] or r['C_approximation']
             or any(r[k] for k in ['B1_reason','B2_reason','C1_reason','C2_reason'])]
-    for name,rs in [('per_tweet_ABC.csv',rows),('groups.csv',summaries),('tests.csv',statrows),('paired_change.csv',contrasts),
-                    ('matched_random.csv',base_rows),('candidate_migration.csv',migration),
-                    ('removed_label_candidates.csv',[r for r in migration if r['status']=='touches_removed_label_unit']),
-                    ('anomalies.csv',errors)]:
-        write_csv(OUT/name,rs)
+    for name, rs in {
+        'per_tweet_ABC.csv': rows,
+        **tables,
+        'candidate_migration.csv': migration,
+        'removed_label_candidates.csv': [r for r in migration if r['status']=='touches_removed_label_unit'],
+        'anomalies.csv': errors,
+    }.items():
+        write_csv(OUT/name, rs)
     resources=[load(p) for p in (OUT/'sessions').glob('*.json')]
     manifest=load(OUT/'manifest.json')
     for p,h in manifest['source_hashes'].items():assert sha(ROOT/p)==h,p

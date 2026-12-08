@@ -20,9 +20,12 @@ The downloader stores artifacts in the local Hugging Face cache. It fetches thre
 python3 -B verify_results.py
 python -B reanalyze_level1.py --out local_runs/level1_tables
 python -B reanalyze_level2.py --out local_runs/level2_tables
+python -B reanalyze_sensitivity.py
 ```
 
 The first command checks sample membership, strict subset counts and headline means using only the standard library. The two replay commands use the original inference-free statistical functions on released per-tweet metrics, the recorded historical correctness covariate and saved random summaries. They use the recorded 10,000-replicate tweet bootstrap without regenerating random permutations. The Level 1 wrapper uses the release projection in place of the historical text-alignment loader. Its replay does not re-establish the original text-preprocessing or checkpoint provenance checks. Review [the result map](results.md) before comparing a run to the deposited CSVs. Different numeric-library versions can shift the last digits.
+
+The A/B/C adapter verifies every row and column of the four archived statistical tables using the recorded analysis functions. It reruns the recorded statistical calculations, including the tweet bootstrap, using saved per-tweet scores and random summaries. It requires NumPy and SciPy and writes nothing by default. To save copies after successful verification, pass `--out local_runs/sensitivity_tables` with a new directory. The adapter leaves undefined F1/F2 and D entries empty. It does not need the corpus, model or individual random permutations.
 
 ## Fresh local numerical replication
 
@@ -37,7 +40,7 @@ The original pass runs all 311 frozen gold-irony rows. Pair masking runs for the
 
 Compare F1/F2, direction and validity per tweet or pair before comparing group means. A portable fresh run starts from upstream files and recomputes the values that the historical run sometimes reused. Reproduction of the actual historical checkpoints byte-for-byte, cross-platform deterministic scores and end-to-end inference in a fresh environment were not tested during packaging.
 
-The original entry points remain in the root directory for implementation provenance. Their historical replay modes expect the private tree of preflight, model-seal, checkpoint, masking and reuse records. Do not point those modes at the deposited tables or claim that those private files are installed by the downloader. A/B/C historical table replay still requires those private records or an additional adapter for the preserved analysis script. The numeric-only Level 1 per-tweet table and historical baseline correctness flags include the covariates needed to rebuild its exploratory statistics. The historical baseline did not separately pin a model revision. Per-tweet random summaries are supplied, but the individual saved random series and older checkpoints are not distributed.
+The historical entry points remain in the root directory. Their checkpoint-based modes expect the private tree of preflight, model-seal, checkpoint, masking and reuse records. The released A/B/C statistical replay starts from saved per-tweet scores. Verifying historical B scores from the original unit and pair vectors, rerunning the original character-provenance audit, and reconstructing the candidate migration or its language review still require the underlying historical records. The original and removed commands above support fresh numerical replication with upstream artifacts. The numeric-only Level 1 per-tweet table and historical baseline correctness flags include the covariates needed to rebuild its exploratory statistics. The historical baseline did not separately pin a model revision. The archive supplies per-tweet random summaries. Individual random series and older checkpoints remain in the original project.
 
 ## Protocol notes
 

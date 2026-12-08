@@ -39,8 +39,10 @@ A model-free check is available directly from the checkout.
 python3 -B verify_results.py
 ```
 
+The A/B/C group summaries, tests, paired contrasts and random comparisons can also be verified offline from the released per-tweet metrics with `python -B reanalyze_sensitivity.py` (NumPy and SciPy required). The [Case 3 masking table](results/candidates/case3_condition_a_masking.csv) provides the saved logits behind the paper's conditional effects for `#irony` in test row 172.
+
 For exact data and weight revisions, see [artifact metadata](config/artifacts.json). The recorded output tables are separate from any future outputs. Repo-local data and fresh results belong in ignored directories.
 
 ## Citation and reuse
 
-Use [CITATION.cff](CITATION.cff) for this repository. Cite [TweetEval](https://aclanthology.org/2020.findings-emnlp.148/), [SemEval-2018 Task 3](https://aclanthology.org/S18-1005/), [Integrated Gradients](https://proceedings.mlr.press/v70/sundararajan17a.html), [Captum](https://arxiv.org/abs/2009.07896), and [Sensitivity-n](https://arxiv.org/abs/1711.06104) where relevant. See [third-party materials and reuse](docs/reuse.md).
+Use [CITATION.cff](CITATION.cff) for this repository and cite the fixed [v1.0.0 tag](https://github.com/kaedehararaven/irony-attribution-faithfulness/tree/v1.0.0). The tagged repository requires GitHub access. Cite [TweetEval](https://aclanthology.org/2020.findings-emnlp.148/), [SemEval-2018 Task 3](https://aclanthology.org/S18-1005/), [Integrated Gradients](https://proceedings.mlr.press/v70/sundararajan17a.html), [Captum](https://arxiv.org/abs/2009.07896), and [Sensitivity-n](https://arxiv.org/abs/1711.06104) where relevant. See [third-party materials and reuse](docs/reuse.md).
