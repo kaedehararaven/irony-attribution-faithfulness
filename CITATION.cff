@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Cite this software archive when using its code or reported results."
 title: "Irony Attribution Faithfulness"
 type: software
-version: "1.0.0"
+version: "1.0.1"
 authors:
   - name: "AIE1903 Research Project"
 repository-code: "https://github.com/kaedehararaven/irony-attribution-faithfulness"

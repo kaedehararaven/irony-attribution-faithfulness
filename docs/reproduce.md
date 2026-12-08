@@ -27,6 +27,14 @@ The first command checks sample membership, strict subset counts and headline me
 
 The A/B/C adapter verifies every row and column of the four archived statistical tables using the recorded analysis functions. It reruns the recorded statistical calculations, including the tweet bootstrap, using saved per-tweet scores and random summaries. It requires NumPy and SciPy and writes nothing by default. To save copies after successful verification, pass `--out local_runs/sensitivity_tables` with a new directory. The adapter leaves undefined F1/F2 and D entries empty. It does not need the corpus, model or individual random permutations.
 
+## Render the paper figures
+
+The [paper figure inventory](../figures/paper/README.md) maps the six SVG, PDF and PNG figures to their inputs. The plotting script reads the released numeric tables without the model or corpus.
+
+```sh
+python -B figures/paper/plot_paper_figures.py --out local_runs/paper_figures
+```
+
 ## Fresh local numerical replication
 
 These commands are for future reproduction. They run the classifier and can take substantial time and memory on CPU. They write only to a fresh subdirectory of the ignored `local_runs/` directory. The original model is evaluated without fine-tuning.
