@@ -1,0 +1,16 @@
+metric,subset,test,n_polarity,n_situational,n_other_verbal,H,p_raw,p_holm_across_single_tag_exclusions,status
+Level1_F1,all,Kruskal–Wallis,157,55,63,24.930093827563887,3.859214418274668e-06,,calculated
+Level1_F1,no_target_tags,Kruskal–Wallis,0,0,0,,,,insufficient_data
+Level1_F1,without_#not,Kruskal–Wallis,63,54,50,2.9932015966304717,0.22388991511335293,0.22388991511335293,calculated
+Level1_F1,without_#irony,Kruskal–Wallis,154,2,42,20.985678637657124,2.7734336742837566e-05,5.546867348567513e-05,calculated
+Level1_F1,without_#sarcasm,Kruskal–Wallis,96,54,34,28.629408215248766,6.070199938546356e-07,1.8210599815639067e-06,calculated
+Level2_formal_F2,all,Kruskal–Wallis,147,45,53,26.65316301404157,1.6305690281833737e-06,,calculated
+Level2_formal_F2,no_target_tags,Kruskal–Wallis,0,0,0,,,,insufficient_data
+Level2_formal_F2,without_#not,Kruskal–Wallis,58,44,43,2.3365443698621107,0.31090366148662424,0.31090366148662424,calculated
+Level2_formal_F2,without_#irony,Kruskal–Wallis,144,2,35,22.071702357378037,1.611353141040829e-05,3.222706282081658e-05,calculated
+Level2_formal_F2,without_#sarcasm,Kruskal–Wallis,91,44,28,32.79122062675257,7.576644553286089e-08,2.2729933659858268e-07,calculated
+Level2_formal_F1,all,Kruskal–Wallis,147,45,53,18.579882721973963,9.234847534475008e-05,,calculated
+Level2_formal_F1,no_target_tags,Kruskal–Wallis,0,0,0,,,,insufficient_data
+Level2_formal_F1,without_#not,Kruskal–Wallis,58,44,43,1.2312148415547564,0.5403125985136469,0.5403125985136469,calculated
+Level2_formal_F1,without_#irony,Kruskal–Wallis,144,2,35,15.808422117503714,0.0003691856002195317,0.0007383712004390634,calculated
+Level2_formal_F1,without_#sarcasm,Kruskal–Wallis,91,44,28,23.98041334886949,6.204680232776398e-06,1.8614040698329196e-05,calculated

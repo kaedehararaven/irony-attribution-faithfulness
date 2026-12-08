@@ -1,0 +1,81 @@
+scope,condition,metric,test,group1,statistic,p_raw,df,effect_size,effect_name,group2,n1,n2,ci_low,ci_high,p_holm,wins,losses,zero_ties,nonzero_n,zero_tolerance,null,p_family,note
+L1_matched_primary,A,F1,KW,three_categories,24.930093827563887,3.859214418274668e-06,2,0.08430181554251429,epsilon_H_squared,,,,,,,,,,,,,,
+L1_matched_primary,A,F1,MWU,polarity_contrast,,1.2475378487035673e-05,,0.3962941517081644,Cliffs_delta,situational_irony,157,55,0.2419224088013896,0.542559351476549,3.7426135461107016e-05,,,,,,,,
+L1_matched_primary,A,F1,MWU,polarity_contrast,,0.0005159277412061525,,0.2997674653725608,Cliffs_delta,other_verbal_irony,157,63,0.14446719239712877,0.44697199474269533,0.001031855482412305,,,,,,,,
+L1_matched_primary,A,F1,MWU,situational_irony,,0.264123330328607,,-0.11976911976911975,Cliffs_delta,other_verbal_irony,55,63,-0.32525252525252524,0.08744588744588744,0.264123330328607,,,,,,,,
+L1_matched_primary,C,F1,KW,three_categories,15.136740909915773,0.0005165334777466267,2,0.048296841580572694,epsilon_H_squared,,,,,,,,,,,,,,
+L1_matched_primary,C,F1,MWU,polarity_contrast,,0.0006557635977000239,,0.3090909090909091,Cliffs_delta,situational_irony,157,55,0.154137232194557,0.45940938042848867,0.0019672907931000717,,,,,,,,
+L1_matched_primary,C,F1,MWU,polarity_contrast,,0.006075527246253316,,0.23688201395207775,Cliffs_delta,other_verbal_irony,157,63,0.07652916793044191,0.38995046001415434,0.012151054492506632,,,,,,,,
+L1_matched_primary,C,F1,MWU,situational_irony,,0.5710939048729955,,-0.06089466089466089,Cliffs_delta,other_verbal_irony,55,63,-0.2692640692640693,0.1480663780663778,0.5710939048729955,,,,,,,,
+L1_matched_common_quality,A,F1,KW,three_categories,25.5692472148272,2.8035513436824772e-06,2,0.13167177214987263,epsilon_H_squared,,,,,,,,,,,,,,
+L1_matched_common_quality,A,F1,MWU,polarity_contrast,,3.3913922513966156e-05,,0.47965367965367967,Cliffs_delta,situational_irony,105,33,0.28022366522366515,0.6611976911976909,0.00010174176754189847,,,,,,,,
+L1_matched_common_quality,A,F1,MWU,polarity_contrast,,0.00014272475876369347,,0.39588744588744595,Cliffs_delta,other_verbal_irony,105,44,0.21471861471861464,0.5640800865800865,0.00028544951752738695,,,,,,,,
+L1_matched_common_quality,A,F1,MWU,situational_irony,,0.18593335227409047,,-0.1776859504132231,Cliffs_delta,other_verbal_irony,33,44,-0.43388429752066116,0.09366391184573009,0.18593335227409047,,,,,,,,
+L1_matched_common_quality,C,F1,KW,three_categories,11.738857330301204,0.002824486600740362,2,0.05440702419162684,epsilon_H_squared,,,,,,,,,,,,,,
+L1_matched_common_quality,C,F1,MWU,polarity_contrast,,0.0019043848581605993,,0.35930735930735924,Cliffs_delta,situational_irony,105,33,0.15784992784992793,0.5480519480519481,0.005713154574481798,,,,,,,,
+L1_matched_common_quality,C,F1,MWU,polarity_contrast,,0.02786074982767204,,0.2290043290043291,Cliffs_delta,other_verbal_irony,105,44,0.03203463203463208,0.4164502164502164,0.05572149965534408,,,,,,,,
+L1_matched_common_quality,C,F1,MWU,situational_irony,,0.3155670235001711,,-0.13498622589531684,Cliffs_delta,other_verbal_irony,33,44,-0.3911845730027548,0.12396694214876036,0.3155670235001711,,,,,,,,
+L2_matched_primary,A,D,sign_D,main_three,166,2.832653608080379e-08,,,,,245,,,,1.9828575256562653e-07,166,79,0,245,0.0,P(positive | nonzero)=0.5,seven supplementary paired D tests,
+L2_matched_primary,A,D,Wilcoxon_D,polarity_contrast,2758.0,2.1666419954941592e-07,,0.4929214929214929,paired_rank_biserial,,147,,,,1.2500048973358568e-06,,,0,,,,seven supplementary paired D tests,Symmetric difference-distribution null centered on0; not a general test of meanD=0
+L2_matched_primary,A,D,sign_D,polarity_contrast,105,2.0833414955597615e-07,,,,,147,,,,1.2500048973358568e-06,105,42,0,147,0.0,P(positive | nonzero)=0.5,seven supplementary paired D tests,
+L2_matched_primary,A,D,Wilcoxon_D,situational_irony,344.0,0.05018424177664749,,0.3352657004830918,paired_rank_biserial,,45,,,,0.20073696710658995,,,0,,,,seven supplementary paired D tests,Symmetric difference-distribution null centered on0; not a general test of meanD=0
+L2_matched_primary,A,D,sign_D,situational_irony,27,0.23269319190831084,,,,,45,,,,0.23269319190831084,27,18,0,45,0.0,P(positive | nonzero)=0.5,seven supplementary paired D tests,
+L2_matched_primary,A,D,Wilcoxon_D,other_verbal_irony,530.0,0.10055108250908368,,0.25925925925925924,paired_rank_biserial,,53,,,,0.20110216501816736,,,0,,,,seven supplementary paired D tests,Symmetric difference-distribution null centered on0; not a general test of meanD=0
+L2_matched_primary,A,D,sign_D,other_verbal_irony,34,0.053438810537711046,,,,,53,,,,0.20073696710658995,34,19,0,53,0.0,P(positive | nonzero)=0.5,seven supplementary paired D tests,
+L2_matched_primary,A,F2,KW,three_categories,26.65316301404157,1.6305690281833737e-06,2,0.10187257443818831,epsilon_H_squared,,,,,,3.2611380563667475e-06,,,,,,,three Level 2 primary tests,
+L2_matched_primary,A,D,KW,three_categories,2.894670313542406,0.2351962147655154,2,0.0036969847667041567,epsilon_H_squared,,,,,,0.2351962147655154,,,,,,,three Level 2 primary tests,
+L2_matched_primary,A,D,Wilcoxon_D,main_three,8739.0,1.203601449601978e-08,,0.42000995520159284,paired_rank_biserial,,245,,,,3.610804348805934e-08,,,0,,,,three Level 2 primary tests,Symmetric difference-distribution null centered on0; not a general test of meanD=0
+L2_matched_primary,A,F2,MWU,polarity_contrast,,1.3213697399431777e-05,,0.4297808012093727,Cliffs_delta,situational_irony,147,45,,,3.9641092198295326e-05,,,,,,,,
+L2_matched_primary,A,F2,MWU,polarity_contrast,,0.0002055101840401949,,0.34437171094853025,Cliffs_delta,other_verbal_irony,147,53,,,0.0004110203680803898,,,,,,,,
+L2_matched_primary,A,F2,MWU,situational_irony,,0.25401952460604327,,-0.13459119496855343,Cliffs_delta,other_verbal_irony,45,53,,,0.25401952460604327,,,,,,,,
+L2_matched_primary,A,D,MWU_gate_closed,polarity_contrast,,,,0.10294784580498861,Cliffs_delta,situational_irony,147,45,,,,,,,,,,,
+L2_matched_primary,A,D,MWU_gate_closed,polarity_contrast,,,,0.14362726222564492,Cliffs_delta,other_verbal_irony,147,53,,,,,,,,,,,
+L2_matched_primary,A,D,MWU_gate_closed,situational_irony,,,,0.05324947589098539,Cliffs_delta,other_verbal_irony,45,53,,,,,,,,,,,
+L2_matched_primary,C,D,sign_D,main_three,159,3.613078626368621e-06,,,,,245,,,,2.5291550384580348e-05,159,86,0,245,0.0,P(positive | nonzero)=0.5,seven supplementary paired D tests,
+L2_matched_primary,C,D,Wilcoxon_D,polarity_contrast,3789.0,0.0014191752833685,,0.3033645890788748,paired_rank_biserial,,147,,,,0.007095876416842501,,,0,,,,seven supplementary paired D tests,Symmetric difference-distribution null centered on0; not a general test of meanD=0
+L2_matched_primary,C,D,sign_D,polarity_contrast,96,0.0002572406347978013,,,,,147,,,,0.0015434438087868077,96,51,0,147,0.0,P(positive | nonzero)=0.5,seven supplementary paired D tests,
+L2_matched_primary,C,D,Wilcoxon_D,situational_irony,393.0,0.15993203341064377,,0.24057971014492754,paired_rank_biserial,,45,,,,0.2703129016913408,,,0,,,,seven supplementary paired D tests,Symmetric difference-distribution null centered on0; not a general test of meanD=0
+L2_matched_primary,C,D,sign_D,situational_irony,28,0.1351564508456704,,,,,45,,,,0.2703129016913408,28,17,0,45,0.0,P(positive | nonzero)=0.5,seven supplementary paired D tests,
+L2_matched_primary,C,D,Wilcoxon_D,other_verbal_irony,434.0,0.01270069977549921,,0.39343116701607267,paired_rank_biserial,,53,,,,0.05080279910199684,,,0,,,,seven supplementary paired D tests,Symmetric difference-distribution null centered on0; not a general test of meanD=0
+L2_matched_primary,C,D,sign_D,other_verbal_irony,35,0.027008317653722358,,,,,53,,,,0.08102495296116707,35,18,0,53,0.0,P(positive | nonzero)=0.5,seven supplementary paired D tests,
+L2_matched_primary,C,F2,KW,three_categories,14.92993767533287,0.0005728029239517868,2,0.05342949452616888,epsilon_H_squared,,,,,,0.0011456058479035736,,,,,,,three Level 2 primary tests,
+L2_matched_primary,C,D,KW,three_categories,0.5566057145362038,0.7570675033949119,2,0.0,epsilon_H_squared,,,,,,0.7570675033949119,,,,,,,three Level 2 primary tests,
+L2_matched_primary,C,D,Wilcoxon_D,main_three,10326.5,1.9584915776592512e-05,,0.3146507383441181,paired_rank_biserial,,245,,,,5.8754747329777537e-05,,,0,,,,three Level 2 primary tests,Symmetric difference-distribution null centered on0; not a general test of meanD=0
+L2_matched_primary,C,F2,MWU,polarity_contrast,,0.0008796954961655907,,0.328193499622071,Cliffs_delta,situational_irony,147,45,,,0.0026390864884967722,,,,,,,,
+L2_matched_primary,C,F2,MWU,polarity_contrast,,0.006897455532079862,,0.2506738544474394,Cliffs_delta,other_verbal_irony,147,53,,,0.013794911064159724,,,,,,,,
+L2_matched_primary,C,F2,MWU,situational_irony,,0.40825722972402545,,-0.09769392033542978,Cliffs_delta,other_verbal_irony,45,53,,,0.40825722972402545,,,,,,,,
+L2_matched_primary,C,D,MWU_gate_closed,polarity_contrast,,,,0.06273620559334847,Cliffs_delta,situational_irony,147,45,,,,,,,,,,,
+L2_matched_primary,C,D,MWU_gate_closed,polarity_contrast,,,,-0.013733795404954452,Cliffs_delta,other_verbal_irony,147,53,,,,,,,,,,,
+L2_matched_primary,C,D,MWU_gate_closed,situational_irony,,,,-0.08763102725366878,Cliffs_delta,other_verbal_irony,45,53,,,,,,,,,,,
+L2_matched_common_quality,A,D,sign_D,main_three,118,2.846498058913572e-09,,,,,161,,,,1.9925486412395005e-08,118,43,0,161,0.0,P(positive | nonzero)=0.5,seven supplementary paired D tests,
+L2_matched_common_quality,A,D,Wilcoxon_D,polarity_contrast,1196.0,8.041328222584111e-06,,0.5167676767676768,paired_rank_biserial,,99,,,,4.140419451463492e-05,,,0,,,,seven supplementary paired D tests,Symmetric difference-distribution null centered on0; not a general test of meanD=0
+L2_matched_common_quality,A,D,sign_D,polarity_contrast,72,6.900699085772487e-06,,,,,99,,,,4.140419451463492e-05,72,27,0,99,0.0,P(positive | nonzero)=0.5,seven supplementary paired D tests,
+L2_matched_common_quality,A,D,Wilcoxon_D,situational_irony,61.0,0.0036366878938305404,,0.6524216524216524,paired_rank_biserial,,26,,,,0.010910063681491621,,,0,,,,seven supplementary paired D tests,Symmetric difference-distribution null centered on0; not a general test of meanD=0
+L2_matched_common_quality,A,D,sign_D,situational_irony,19,0.028959274291992188,,,,,26,,,,0.028959274291992188,19,7,0,26,0.0,P(positive | nonzero)=0.5,seven supplementary paired D tests,
+L2_matched_common_quality,A,D,Wilcoxon_D,other_verbal_irony,125.0,0.0010838708716369926,,0.6246246246246246,paired_rank_biserial,,36,,,,0.0043354834865479705,,,0,,,,seven supplementary paired D tests,Symmetric difference-distribution null centered on0; not a general test of meanD=0
+L2_matched_common_quality,A,D,sign_D,other_verbal_irony,27,0.00393317302223295,,,,,36,,,,0.010910063681491621,27,9,0,36,0.0,P(positive | nonzero)=0.5,seven supplementary paired D tests,
+L2_matched_common_quality,A,F2,KW,three_categories,21.848354855504862,1.8017313022479004e-05,2,0.12562249908547382,epsilon_H_squared,,,,,,3.603462604495801e-05,,,,,,,three Level 2 primary tests,
+L2_matched_common_quality,A,D,KW,three_categories,0.7642590009740502,0.6824066754862101,2,0.0,epsilon_H_squared,,,,,,0.6824066754862101,,,,,,,three Level 2 primary tests,
+L2_matched_common_quality,A,D,Wilcoxon_D,main_three,2894.0,9.299634818944996e-10,,0.5561690054443678,paired_rank_biserial,,161,,,,2.789890445683499e-09,,,0,,,,three Level 2 primary tests,Symmetric difference-distribution null centered on0; not a general test of meanD=0
+L2_matched_common_quality,A,F2,MWU,polarity_contrast,,0.00015654854589807295,,0.4832944832944832,Cliffs_delta,situational_irony,99,26,,,0.00046964563769421886,,,,,,,,
+L2_matched_common_quality,A,F2,MWU,polarity_contrast,,0.0005004948232434064,,0.39281705948372614,Cliffs_delta,other_verbal_irony,99,36,,,0.0010009896464868127,,,,,,,,
+L2_matched_common_quality,A,F2,MWU,situational_irony,,0.2016909457974877,,-0.1923076923076923,Cliffs_delta,other_verbal_irony,26,36,,,0.2016909457974877,,,,,,,,
+L2_matched_common_quality,A,D,MWU_gate_closed,polarity_contrast,,,,-0.06060606060606055,Cliffs_delta,situational_irony,99,26,,,,,,,,,,,
+L2_matched_common_quality,A,D,MWU_gate_closed,polarity_contrast,,,,0.05555555555555558,Cliffs_delta,other_verbal_irony,99,36,,,,,,,,,,,
+L2_matched_common_quality,A,D,MWU_gate_closed,situational_irony,,,,0.15170940170940161,Cliffs_delta,other_verbal_irony,26,36,,,,,,,,,,,
+L2_matched_common_quality,C,D,sign_D,main_three,114,1.3178594042330496e-07,,,,,161,,,,9.225015829631348e-07,114,47,0,161,0.0,P(positive | nonzero)=0.5,seven supplementary paired D tests,
+L2_matched_common_quality,C,D,Wilcoxon_D,polarity_contrast,1373.0,0.00011991525200315185,,0.44525252525252523,paired_rank_biserial,,99,,,,0.0006656421796087559,,,0,,,,seven supplementary paired D tests,Symmetric difference-distribution null centered on0; not a general test of meanD=0
+L2_matched_common_quality,C,D,sign_D,polarity_contrast,69,0.00011094036326812598,,,,,99,,,,0.0006656421796087559,69,30,0,99,0.0,P(positive | nonzero)=0.5,seven supplementary paired D tests,
+L2_matched_common_quality,C,D,Wilcoxon_D,situational_irony,78.0,0.01327509438986435,,0.5555555555555556,paired_rank_biserial,,26,,,,0.03916440230343389,,,0,,,,seven supplementary paired D tests,Symmetric difference-distribution null centered on0; not a general test of meanD=0
+L2_matched_common_quality,C,D,sign_D,situational_irony,20,0.009355306625366211,,,,,26,,,,0.037421226501464844,20,6,0,26,0.0,P(positive | nonzero)=0.5,seven supplementary paired D tests,
+L2_matched_common_quality,C,D,Wilcoxon_D,other_verbal_irony,175.0,0.013054800767811296,,0.4744744744744745,paired_rank_biserial,,36,,,,0.03916440230343389,,,0,,,,seven supplementary paired D tests,Symmetric difference-distribution null centered on0; not a general test of meanD=0
+L2_matched_common_quality,C,D,sign_D,other_verbal_irony,25,0.028816719655878845,,,,,36,,,,0.03916440230343389,25,11,0,36,0.0,P(positive | nonzero)=0.5,seven supplementary paired D tests,
+L2_matched_common_quality,C,F2,KW,three_categories,14.392701013655987,0.0007493154460540756,2,0.0784348165421265,epsilon_H_squared,,,,,,0.0014986308921081512,,,,,,,three Level 2 primary tests,
+L2_matched_common_quality,C,D,KW,three_categories,0.09226522270000714,0.9549153211840015,2,0.0,epsilon_H_squared,,,,,,0.9549153211840015,,,,,,,three Level 2 primary tests,
+L2_matched_common_quality,C,D,Wilcoxon_D,main_three,3449.5,2.1788984986212224e-07,,0.4709761521355724,paired_rank_biserial,,161,,,,6.536695495863668e-07,,,0,,,,three Level 2 primary tests,Symmetric difference-distribution null centered on0; not a general test of meanD=0
+L2_matched_common_quality,C,F2,MWU,polarity_contrast,,0.0011991692470017471,,0.41414141414141414,Cliffs_delta,situational_irony,99,26,,,0.0035975077410052413,,,,,,,,
+L2_matched_common_quality,C,F2,MWU,polarity_contrast,,0.010318607778703574,,0.2895622895622896,Cliffs_delta,other_verbal_irony,99,36,,,0.02063721555740715,,,,,,,,
+L2_matched_common_quality,C,F2,MWU,situational_irony,,0.1642643660003701,,-0.20940170940170943,Cliffs_delta,other_verbal_irony,26,36,,,0.1642643660003701,,,,,,,,
+L2_matched_common_quality,C,D,MWU_gate_closed,polarity_contrast,,,,-0.034965034965035,Cliffs_delta,situational_irony,99,26,,,,,,,,,,,
+L2_matched_common_quality,C,D,MWU_gate_closed,polarity_contrast,,,,0.0005611672278338364,Cliffs_delta,other_verbal_irony,99,36,,,,,,,,,,,
+L2_matched_common_quality,C,D,MWU_gate_closed,situational_irony,,,,0.044871794871794934,Cliffs_delta,other_verbal_irony,26,36,,,,,,,,,,,

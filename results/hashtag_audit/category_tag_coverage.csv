@@ -1,0 +1,10 @@
+cohort,category,n,not_n,irony_n,sarcasm_n,any_n,multiple_target_tags_n,none_n
+gold_three_categories,polarity_contrast,157,94,3,61,157,1,0
+gold_three_categories,situational_irony,56,1,54,1,56,0,0
+gold_three_categories,other_verbal_irony,63,13,21,29,63,0,0
+Level1_Primary,polarity_contrast,157,94,3,61,157,1,0
+Level1_Primary,situational_irony,55,1,53,1,55,0,0
+Level1_Primary,other_verbal_irony,63,13,21,29,63,0,0
+Level2_formal_Primary,polarity_contrast,147,89,3,56,147,1,0
+Level2_formal_Primary,situational_irony,45,1,43,1,45,0,0
+Level2_formal_Primary,other_verbal_irony,53,10,18,25,53,0,0

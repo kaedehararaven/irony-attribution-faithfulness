@@ -1,0 +1,49 @@
+{
+  "dataset": {
+    "repo": "cardiffnlp/tweet_eval",
+    "subset": "irony",
+    "revision": "b3a375baf0f409c77e6bc7aa35102b7b3534f8be",
+    "splits": {
+      "train": {
+        "file": "irony/train-00000-of-00001.parquet",
+        "rows": 2862,
+        "sha256": "541de8c14f53024660fa5ae1534489b51106c5f4905da294e47ded7e09d73ad0"
+      },
+      "validation": {
+        "file": "irony/validation-00000-of-00001.parquet",
+        "rows": 955,
+        "sha256": "2ac02a5943b02808f1998dfacba7fce89033be6b3e4bbb465a26faafabf21191"
+      },
+      "test": {
+        "file": "irony/test-00000-of-00001.parquet",
+        "rows": 784,
+        "sha256": "d6bcf4eae70637cacc9239773684a37cbfa3ef98fde5f173355651afee477862"
+      }
+    }
+  },
+  "model": {
+    "repo": "cardiffnlp/twitter-roberta-base-irony",
+    "revision": "3bf8f118bdf6b00c99658151ef10c9a0b9afd6bf",
+    "artifacts": {
+      "config.json": "b1e3f625af525fd1a1400bffb9d369231a0bc2b2816eecff28e6b982cbb76595",
+      "merges.txt": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+      "pytorch_model.bin": "9c82ae7d8e6639f22c7a91d1fab78b880a9862d71d2c9f1fa68d79da1d644bad",
+      "special_tokens_map.json": "7638f5bbbe86ef6d604ef28ad3647dc690d6d117c81c0d63e885416be8da1150",
+      "vocab.json": "06b4d46c8e752d410213d9548eb27a54db70fda0319b6271fb8d59dead5e1cab"
+    },
+    "config_serialized_sha256": "aeeb78d3e98316c9a2f588d05d8a3059b5536c7022228a37e03cc08ebedc11f3",
+    "tokenizer_backend_sha256": "ce89c2deda8ad95e8224d99916fe51d3e854f121b88d5407d565323627ac417b"
+  },
+  "frozen_full_label_source_sha256": "8f8b23efe43debe4e6ab267825c1240d1a63bfd8fa4da326d45198113f4303c1",
+  "integration_steps": 800,
+  "cpu_threads": 2,
+  "target": 1,
+  "positive_label": "irony",
+  "seed_l1": 20261101,
+  "seed_l2": 20261127,
+  "random_permutations": 10000,
+  "strict_residual": {
+    "absolute_max": 0.005,
+    "relative_max": 0.01
+  }
+}

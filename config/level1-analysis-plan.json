@@ -1,0 +1,44 @@
+{
+  "scope": {
+    "Primary": {
+      "all_mapping_valid": 310,
+      "main_three": 275,
+      "uncertain_separate": 35
+    },
+    "Sensitivity": {
+      "all_mapping_valid": 215,
+      "main_three": 191,
+      "uncertain_separate": 24
+    }
+  },
+  "alpha": 0.05,
+  "bootstrap": {
+    "repetitions": 10000,
+    "seed": 20261101,
+    "unit": "Tweet",
+    "interval": "two-sided95% percentile, linear quantiles; pointwise, not multiplicity-adjusted",
+    "resampling": "Within category with replacement for category/Cliff effects; paired Tweet indices for LIG-random and covariate correlations"
+  },
+  "kw": "SciPy tie-corrected Kruskal-Wallis, main three only; all pairwise comparisons reported regardless omnibus p",
+  "kw_effect": "epsilon_H_squared=max(0,(H-k+1)/(N-k)); descriptive omnibus rank effect",
+  "pairwise": "MWU two-sided asymptotic, tie correction, continuity correction; Holm family of3 within each analysis",
+  "cliff": "delta=P(first>second)-P(first<second)=2*U_first/(n_first*n_second)-1; ties zero; stratified Tweet bootstrap95%CI",
+  "random": "Use ONLY saved per-Tweet random_mean; paired mean/median differences bootstrap; two-sided exact sign/binomial test of P(positive difference | nonzero)=0.5; Holm family4 categories per analysis; tolerance1e-12 for zero",
+  "confounders": "unit_count; historical baseline predicted correctness (gold-irony conditional recall); saved original raw class1 logit",
+  "association": "Spearman rho with paired-Tweet bootstrap CI; no small-sample asymptotic correlation p interpretation",
+  "regression": {
+    "outcome": "Faithfulness Spearman on original scale",
+    "reference_category": "polarity_contrast",
+    "main_three_only": true,
+    "model_A": "1 + situational + other + z(log1p(unit_count)) + baseline_correct + z(original_logit)",
+    "model_B": "1 + situational + other + z(log1p(unit_count)) + z(original_logit)",
+    "both_models_always_reported": true,
+    "standardization": "within each analysis main-three, population SD ddof0",
+    "inference": "OLS HC3 sandwich; asymptotic normal95%CI and z p; joint2df category Wald chi-square",
+    "multiplicity": "three adjusted category contrasts Holm per model/analysis; joint tests and coefficient p explicitly exploratory unadjusted"
+  },
+  "no_new_model_inference": true,
+  "no_new_random_rank_permutations": true,
+  "no_p_value_based_choice": "No group, filter, model, CI or test selection after inspecting p values",
+  "cross_analysis": "Sensitivity overlaps Primary; not an independent replication. No pooled two-sample Primary-vs-Sensitivity test."
+}

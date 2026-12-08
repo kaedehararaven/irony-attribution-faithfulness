@@ -1,0 +1,87 @@
+{
+  "model": "cardiffnlp/twitter-roberta-base-irony",
+  "revision": "3bf8f118bdf6b00c99658151ef10c9a0b9afd6bf",
+  "id2label": {
+    "0": "non_irony",
+    "1": "irony"
+  },
+  "tokenizer_and_model_config_match": true,
+  "all_span_and_subtraction_checks_pass": true,
+  "max_original_gap": 0.0,
+  "max_masked_gap": 0.0,
+  "max_abs_masked_gap_by_origin": {
+    "new_computation": 0.0,
+    "historical_reuse": 0.0
+  },
+  "sign_disagreements": [],
+  "all": {
+    "n": 116,
+    "tweets": 116,
+    "negative_lig": 108,
+    "negative_effect": 112,
+    "both_negative": 104,
+    "negative_margin_effect": 112,
+    "zero_effect": 0
+  },
+  "without_uncertain": {
+    "n": 107,
+    "tweets": 107,
+    "negative_lig": 99,
+    "negative_effect": 103,
+    "both_negative": 95,
+    "negative_margin_effect": 103,
+    "zero_effect": 0
+  },
+  "by_category": {
+    "other_verbal_irony": {
+      "n": 13,
+      "tweets": 13,
+      "negative_lig": 13,
+      "negative_effect": 12,
+      "both_negative": 12,
+      "negative_margin_effect": 12,
+      "zero_effect": 0
+    },
+    "polarity_contrast": {
+      "n": 93,
+      "tweets": 93,
+      "negative_lig": 85,
+      "negative_effect": 90,
+      "both_negative": 82,
+      "negative_margin_effect": 90,
+      "zero_effect": 0
+    },
+    "situational_irony": {
+      "n": 1,
+      "tweets": 1,
+      "negative_lig": 1,
+      "negative_effect": 1,
+      "both_negative": 1,
+      "negative_margin_effect": 1,
+      "zero_effect": 0
+    },
+    "uncertain": {
+      "n": 9,
+      "tweets": 9,
+      "negative_lig": 9,
+      "negative_effect": 9,
+      "both_negative": 9,
+      "negative_margin_effect": 9,
+      "zero_effect": 0
+    }
+  },
+  "residual_pass": {
+    "n": 87,
+    "tweets": 87,
+    "negative_lig": 81,
+    "negative_effect": 84,
+    "both_negative": 78,
+    "negative_margin_effect": 84,
+    "zero_effect": 0
+  },
+  "term_counts": {
+    "#not": 92,
+    "#NOT": 13,
+    "#Not": 11
+  }
+}

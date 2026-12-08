@@ -1,0 +1,7 @@
+# Third-party materials and reuse
+
+The repository contains project-developed research code, project-assigned category labels keyed by dataset index, numeric results and aggregate figures. It contains no dependency source distributions, model binaries, raw tweet text, masked tweet text, or token/substring renderings from the dataset. The project supplies no blanket open-source license for this release. A citation file records how to cite it. Dependencies retain their respective upstream terms.
+
+- [TweetEval](https://github.com/cardiffnlp/tweeteval#license) says its individual tasks and Twitter-derived data may have separate restrictions. The [Hugging Face dataset card](https://huggingface.co/datasets/cardiffnlp/tweet_eval) lists the license as unknown. Obtain the material directly and review the applicable upstream terms before redistributing it.
+- [SemEval-2018 Task 3](https://github.com/Cyvhee/SemEval2018-Task3) is the underlying task. The released category labels are this project's operational classifications. No SemEval source corpus or official fine-grained annotations are included. The [annotation guide](annotation-guideline-v0.3.md) cites its sources and supplies project rules.
+- [The classifier model card](https://huggingface.co/cardiffnlp/twitter-roberta-base-irony) identifies the TweetEval irony classifier. The fetch script gets the recorded files directly from upstream. The model weights and tokenizer assets are external artifacts. This repository makes no grant of rights over them.
