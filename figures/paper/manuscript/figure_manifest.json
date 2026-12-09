@@ -1,0 +1,34 @@
+{
+  "1": {
+    "released_path_relative_to_figures_paper": "manuscript/figure01_workflow.png",
+    "manuscript_png_sha256": "c3b41737e2c6a5747d80f99c6901d43681ef346359bc4bdb26184e489503a4e5"
+  },
+  "2": {
+    "released_path_relative_to_figures_paper": "01_single_unit_faithfulness.png",
+    "manuscript_png_sha256": "38b7de21ce4145b48227dee95f0dbf9bd77895687640708673885d71786587c4"
+  },
+  "3": {
+    "released_path_relative_to_figures_paper": "02_paired_single_joint_faithfulness.png",
+    "manuscript_png_sha256": "36f22f3d3acc51956aa5cb0733b8d54d6256b6bc1866c5e0f02b923aa6821275"
+  },
+  "4": {
+    "released_path_relative_to_figures_paper": "05_abc_sensitivity.png",
+    "manuscript_png_sha256": "808993c791444781c3bbb9b0e90dd49176dbcf5ddd827afc9d1d3ebb960a1548"
+  },
+  "5": {
+    "released_path_relative_to_figures_paper": "manuscript/figure05_pair_modes.png",
+    "manuscript_png_sha256": "d1e9826623b0430fbfff2790a2e2e6dc7cd6e0f4e7b87ff79d6c92d197cea9c4"
+  },
+  "6": {
+    "released_path_relative_to_figures_paper": null,
+    "manuscript_png_sha256": "cacb0678e832ac6bd45bfdfe8b3a9170e3b3acec63239a30518b65bdc3e389b8"
+  },
+  "7": {
+    "released_path_relative_to_figures_paper": "04_marker_sign_distributions.png",
+    "manuscript_png_sha256": "e63b580ce4cf3145f7bebb329e271ae4498ad85a7315325f4b289306f7ce5f59"
+  },
+  "8": {
+    "released_path_relative_to_figures_paper": "06_qualitative_case_effects.png",
+    "manuscript_png_sha256": "79a754d79566515fd474b46f4f878dd80129519281ba5625491147ef36a63d46"
+  }
+}

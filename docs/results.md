@@ -13,7 +13,7 @@ CSV records are full-precision projections of existing project outputs. Group co
 | [Sensitivity](../results/sensitivity/) | All A/B/C per-tweet statistics, candidate migration, grouped results, paired intervals, test results and matched random summaries. Undefined F1 and joint effects remain missing where appropriate. |
 | [Quality](../results/quality/) | Observed position-ID endpoint correction and the historical 200/400/800/1600-step numerical diagnostics. The targeted 1600 cases have a different sampling rule. |
 
-The [annotation guide](annotation-guideline-v0.3.md) and [candidate screening guide](pair-screening-v0.3.md) preserve the project rules. The [annotation provenance statement](annotation-provenance.md) documents the two historical comparison files. The [paper figure inventory](../figures/paper/README.md) records the six figures and their numeric inputs. The scientific tables are supplied in place of the draft paper and presentation.
+The [annotation guide](annotation-guideline-v0.3.md) and [candidate screening guide](pair-screening-v0.3.md) preserve the project rules. The [annotation provenance statement](annotation-provenance.md) documents the two historical comparison files. The [final manuscript figure inventory](../figures/paper/manuscript/README.md) records the eight figures and their numeric inputs. The scientific tables are supplied in place of the draft paper and presentation.
 
 ## Case 3 provenance
 

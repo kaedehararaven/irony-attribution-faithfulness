@@ -26,12 +26,12 @@ F1 and F2 above refer to **Faithfulness**, not classification F1. Higher F2 indi
 | [config/](config/) | Artifact hashes, fixed classifier revision, random seeds, numerical thresholds and analysis plans |
 | [annotations/](annotations/) | Frozen index-to-category assignments and the Level 2 sample lists |
 | [results/](results/) | Full-precision text-free tables for formal, pilot, candidate, marker, sensitivity and quality analyses |
-| [figures/](figures/) | Six paper figures with plotting code and four historical research figures |
+| [figures/](figures/) | Eight manuscript figure workflows and their archived assets |
 | [docs/](docs/) | Frozen guidelines, annotation provenance, evidence map, reuse terms and the execution guide |
 
 ## Reproduce
 
-Use Python 3.13.5 and a CPU environment matching the recorded run when possible. See [the paper figure inventory](figures/paper/README.md) and [the reproducibility guide](docs/reproduce.md) for installation, artifact retrieval, execution commands, expected results and limitations.
+Use Python 3.13.5 and a CPU environment matching the recorded run when possible. See [the final manuscript figure inventory](figures/paper/manuscript/README.md) and [the reproducibility guide](docs/reproduce.md) for installation, artifact retrieval, execution commands, expected results and limitations.
 
 A model-free check is available directly from the checkout.
 
@@ -45,4 +45,4 @@ For exact data and weight revisions, see [artifact metadata](config/artifacts.js
 
 ## Citation and reuse
 
-Use [CITATION.cff](CITATION.cff) for this repository and cite the fixed [v1.0.1 tag](https://github.com/kaedehararaven/irony-attribution-faithfulness/tree/v1.0.1). The tagged repository requires GitHub access. Cite [TweetEval](https://aclanthology.org/2020.findings-emnlp.148/), [SemEval-2018 Task 3](https://aclanthology.org/S18-1005/), [Integrated Gradients](https://proceedings.mlr.press/v70/sundararajan17a.html), [Captum](https://arxiv.org/abs/2009.07896), and [Sensitivity-n](https://arxiv.org/abs/1711.06104) where relevant. See [third-party materials and reuse](docs/reuse.md).
+Use [CITATION.cff](CITATION.cff) for this repository and cite the fixed [v1.0.2 tag](https://github.com/kaedehararaven/irony-attribution-faithfulness/tree/v1.0.2). The tagged repository requires GitHub access. Cite [TweetEval](https://aclanthology.org/2020.findings-emnlp.148/), [SemEval-2018 Task 3](https://aclanthology.org/S18-1005/), [Integrated Gradients](https://proceedings.mlr.press/v70/sundararajan17a.html), [Captum](https://arxiv.org/abs/2009.07896), and [Sensitivity-n](https://arxiv.org/abs/1711.06104) where relevant. See [third-party materials and reuse](docs/reuse.md).

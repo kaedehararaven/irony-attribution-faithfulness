@@ -29,7 +29,7 @@ The A/B/C adapter verifies every row and column of the four archived statistical
 
 ## Render the paper figures
 
-The [paper figure inventory](../figures/paper/README.md) maps the six SVG, PDF and PNG figures to their inputs. The plotting script reads the released numeric tables without the model or corpus.
+The [final manuscript figure inventory](../figures/paper/manuscript/README.md) maps all eight figures to their archived assets and plotting inputs. Seven exact PNGs are available. Rebuild the full-Tweet figure locally using the verified upstream test split and the released numeric records. The plotting scripts make no model calls.
 
 ```sh
 python -B figures/paper/plot_paper_figures.py --out local_runs/paper_figures

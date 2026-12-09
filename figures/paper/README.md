@@ -1,6 +1,8 @@
 # Paper figures
 
-This directory records the six manuscript figures. The figures use the released numeric tables and contain no full Tweet text. Each figure is supplied as an SVG, a PDF and a 300 DPI PNG.
+See the [final submission figure map](manuscript/README.md) for the eight manuscript figures and updated renderers. This directory also retains six earlier figure assets with their original plotting script.
+
+The six original plotting assets are listed below. The figures use the released numeric tables and contain no full Tweet text. Each figure is supplied as an SVG, a PDF and a 300 DPI PNG.
 
 | Figure | Evidence | Released input |
 |---|---|---|
